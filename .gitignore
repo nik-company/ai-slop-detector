@@ -1,0 +1,10 @@
+node_modules/
+dist/
+dist-server/
+test-results/
+playwright-report/
+.hallmark/screenshots/
+.env
+.env.*
+!.env.example
+*.log

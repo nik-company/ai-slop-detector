@@ -1,0 +1,40 @@
+{
+  "name": "neuro-truth-detector",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch server/index.ts",
+    "build": "vite build && tsup server/index.ts --format esm --platform node --out-dir dist-server --external vite --clean",
+    "start": "node dist-server/index.js --production",
+    "check": "tsc --noEmit && vitest run",
+    "test": "vitest run",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@fontsource-variable/golos-text": "5.2.8",
+    "@fontsource-variable/jetbrains-mono": "5.2.8",
+    "dotenv": "17.2.3",
+    "express": "5.3.0",
+    "express-rate-limit": "^8.7.2",
+    "lru-cache": "^11.5.3",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "tldts": "^7.4.19",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.56.1",
+    "@types/express": "5.0.5",
+    "@types/node": "24.10.1",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "5.1.1",
+    "jsdom": "27.2.0",
+    "tsup": "8.5.1",
+    "tsx": "4.20.6",
+    "typescript": "5.9.3",
+    "vite": "7.2.4",
+    "vitest": "4.0.13"
+  }
+}
